@@ -121,3 +121,35 @@ Y:\AddOns\From SICAME Group\Addon Teamwork\Sources_Addons_Sicame\BCM_SoldTo\obj\
 Y:\AddOns\From SICAME Group\Addon Teamwork\Sources_Addons_Sicame\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.csproj.CopyComplete
 Y:\AddOns\From SICAME Group\Addon Teamwork\Sources_Addons_Sicame\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.exe
 Y:\AddOns\From SICAME Group\Addon Teamwork\Sources_Addons_Sicame\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.pdb
+C:\Users\Phoenix\Phoenix_SICAME_BCM_SoldTo-main\bin\x64\Debug\BCM_SoldTo.exe.config
+C:\Users\Phoenix\Phoenix_SICAME_BCM_SoldTo-main\bin\x64\Debug\BCM_SoldTo.exe
+C:\Users\Phoenix\Phoenix_SICAME_BCM_SoldTo-main\bin\x64\Debug\BCM_SoldTo.pdb
+C:\Users\Phoenix\Phoenix_SICAME_BCM_SoldTo-main\bin\x64\Debug\de\BCM_SoldTo.resources.dll
+C:\Users\Phoenix\Phoenix_SICAME_BCM_SoldTo-main\bin\x64\Debug\en\BCM_SoldTo.resources.dll
+C:\Users\Phoenix\Phoenix_SICAME_BCM_SoldTo-main\bin\x64\Debug\es\BCM_SoldTo.resources.dll
+C:\Users\Phoenix\Phoenix_SICAME_BCM_SoldTo-main\bin\x64\Debug\fr\BCM_SoldTo.resources.dll
+C:\Users\Phoenix\Phoenix_SICAME_BCM_SoldTo-main\bin\x64\Debug\it\BCM_SoldTo.resources.dll
+C:\Users\Phoenix\Phoenix_SICAME_BCM_SoldTo-main\bin\x64\Debug\nl\BCM_SoldTo.resources.dll
+C:\Users\Phoenix\Phoenix_SICAME_BCM_SoldTo-main\bin\x64\Debug\pt\BCM_SoldTo.resources.dll
+C:\Users\Phoenix\Phoenix_SICAME_BCM_SoldTo-main\bin\x64\Debug\SAPBusinessOneSDK.dll
+C:\Users\Phoenix\Phoenix_SICAME_BCM_SoldTo-main\obj\x64\Debug\BCM_SoldTo.Properties.Resources.resources
+C:\Users\Phoenix\Phoenix_SICAME_BCM_SoldTo-main\obj\x64\Debug\BCM_SoldTo.ResourcesFiles.Res.de.resources
+C:\Users\Phoenix\Phoenix_SICAME_BCM_SoldTo-main\obj\x64\Debug\BCM_SoldTo.ResourcesFiles.Res.en.resources
+C:\Users\Phoenix\Phoenix_SICAME_BCM_SoldTo-main\obj\x64\Debug\BCM_SoldTo.ResourcesFiles.Res.es.resources
+C:\Users\Phoenix\Phoenix_SICAME_BCM_SoldTo-main\obj\x64\Debug\BCM_SoldTo.ResourcesFiles.Res.fr.resources
+C:\Users\Phoenix\Phoenix_SICAME_BCM_SoldTo-main\obj\x64\Debug\BCM_SoldTo.ResourcesFiles.Res.it.resources
+C:\Users\Phoenix\Phoenix_SICAME_BCM_SoldTo-main\obj\x64\Debug\BCM_SoldTo.ResourcesFiles.Res.nl.resources
+C:\Users\Phoenix\Phoenix_SICAME_BCM_SoldTo-main\obj\x64\Debug\BCM_SoldTo.ResourcesFiles.Res.pt.resources
+C:\Users\Phoenix\Phoenix_SICAME_BCM_SoldTo-main\obj\x64\Debug\BCM_SoldTo.csproj.GenerateResource.cache
+C:\Users\Phoenix\Phoenix_SICAME_BCM_SoldTo-main\obj\x64\Debug\BCM_SoldTo.csproj.CoreCompileInputs.cache
+C:\Users\Phoenix\Phoenix_SICAME_BCM_SoldTo-main\obj\x64\Debug\de\BCM_SoldTo.resources.dll
+C:\Users\Phoenix\Phoenix_SICAME_BCM_SoldTo-main\obj\x64\Debug\en\BCM_SoldTo.resources.dll
+C:\Users\Phoenix\Phoenix_SICAME_BCM_SoldTo-main\obj\x64\Debug\es\BCM_SoldTo.resources.dll
+C:\Users\Phoenix\Phoenix_SICAME_BCM_SoldTo-main\obj\x64\Debug\fr\BCM_SoldTo.resources.dll
+C:\Users\Phoenix\Phoenix_SICAME_BCM_SoldTo-main\obj\x64\Debug\it\BCM_SoldTo.resources.dll
+C:\Users\Phoenix\Phoenix_SICAME_BCM_SoldTo-main\obj\x64\Debug\nl\BCM_SoldTo.resources.dll
+C:\Users\Phoenix\Phoenix_SICAME_BCM_SoldTo-main\obj\x64\Debug\pt\BCM_SoldTo.resources.dll
+C:\Users\Phoenix\Phoenix_SICAME_BCM_SoldTo-main\obj\x64\Debug\BCM_SoldTo.csproj.CopyComplete
+C:\Users\Phoenix\Phoenix_SICAME_BCM_SoldTo-main\obj\x64\Debug\BCM_SoldTo.exe
+C:\Users\Phoenix\Phoenix_SICAME_BCM_SoldTo-main\obj\x64\Debug\BCM_SoldTo.pdb
+C:\Users\Phoenix\Phoenix_SICAME_BCM_SoldTo-main\obj\x64\Debug\BCM_SoldTo.csproj.AssemblyReference.cache

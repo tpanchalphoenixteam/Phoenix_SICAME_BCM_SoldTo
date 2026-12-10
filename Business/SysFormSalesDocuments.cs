@@ -130,39 +130,122 @@ namespace BCM_SoldTo.Business
             }
         }
 
- 
+
+        //private void CardCodeValidateAfter(object sboObject, SBOItemEventArg pVal)
+        //{
+        //    //string cardCode = string.Empty;
+        //    if (SAPbouiCOM.Framework.Application.SBO_Application.Forms.Item(pVal.FormUID).Mode != BoFormMode.fm_ADD_MODE) { return; }
+        //    if (!SAPbouiCOM.Framework.Application.SBO_Application.Forms.Item(pVal.FormUID).Visible) { return; }
+        //    //if (!string.IsNullOrEmpty(VariablesGlobales.SBO_Application.Forms.ActiveForm.DataSources.DBDataSources.Item("ORDR").GetValue("CardCode", 0).ToString()))
+        //    //{
+        //    //    cardCode = VariablesGlobales.SBO_Application.Forms.ActiveForm.DataSources.DBDataSources.Item("ORDR").GetValue("CardCode", 0).ToString();
+        //    //}
+
+        //    string cardCode = VariablesGlobales.SBO_Application.Forms.ActiveForm.DataSources.DBDataSources.Item("ORDR").GetValue("CardCode", 0).ToString();
+        //    string fatherCard = VariablesGlobales.SBO_Application.Forms.ActiveForm.DataSources.DBDataSources.Item("OCRD").GetValue("FatherCard", 0).ToString();
+        //    if (cardCode == "") { return; }
+        //    if (fatherCard == "") { return; }
+
+        //    EventFilters filters = null;
+
+        //    try
+        //    {
+        //        filters = VariablesGlobales.SBO_Application.GetFilter(); 
+        //        VariablesGlobales.SBO_Application.SetFilter(null);  
+
+        //        ((EditText)SAPbouiCOM.Framework.Application.SBO_Application.Forms.Item(pVal.FormUID).Items.Item("BCMSOLDTO").Specific).Value = "";
+        //        ((EditText)SAPbouiCOM.Framework.Application.SBO_Application.Forms.Item(pVal.FormUID).Items.Item("BCMSOLDTO").Specific).Value =  GetAdressBCM_SoldTo(fatherCard);
+        //    }
+        //    catch (Exception e)
+        //    {
+        //        string msg = "SOLDTO_CardCodeValidateAfter: " + e.Message;
+        //        throw new Exception(msg);
+        //    }
+        //    finally
+        //    {
+        //        VariablesGlobales.SBO_Application.SetFilter(filters);  
+        //    }
+        //}
         private void CardCodeValidateAfter(object sboObject, SBOItemEventArg pVal)
         {
-            if (SAPbouiCOM.Framework.Application.SBO_Application.Forms.Item(pVal.FormUID).Mode != BoFormMode.fm_ADD_MODE) { return; }
-            if (!SAPbouiCOM.Framework.Application.SBO_Application.Forms.Item(pVal.FormUID).Visible) { return; }
+            // Only react to a real user change, not navigation or a form load
+            if (!pVal.ItemChanged || pVal.InnerEvent) return;
 
-            string cardCode = VariablesGlobales.SBO_Application.Forms.ActiveForm.DataSources.DBDataSources.Item("ORDR").GetValue("CardCode", 0).ToString();
-            string fatherCard = VariablesGlobales.SBO_Application.Forms.ActiveForm.DataSources.DBDataSources.Item("OCRD").GetValue("FatherCard", 0).ToString();
-            if (cardCode == "") { return; }
-            if (fatherCard == "") { return; }
+            SAPbouiCOM.Form oForm = SAPbouiCOM.Framework.Application.SBO_Application.Forms.Item(pVal.FormUID);
+            if (oForm.Mode != BoFormMode.fm_ADD_MODE) return;
+            if (!oForm.Visible) return;
+
+            // Choose the header table from the form type
+            string headerTable;
+            switch (oForm.TypeEx)
+            {
+                case "139": headerTable = "ORDR"; break;  // Sales Order
+                case "140": headerTable = "ODLN"; break;  // Delivery
+                case "133": headerTable = "OINV"; break;  // A/R Invoice
+                case "149": headerTable = "OQUT"; break;  // Sales Quotation
+                default: return;
+            }
+
+            string cardCode = oForm.DataSources.DBDataSources.Item(headerTable)
+                                   .GetValue("CardCode", 0).Trim();
+            if (string.IsNullOrEmpty(cardCode)) return;
+
+            // Read FatherCard from the database (OCRD is not a data source on this form)
+            string fatherCard = GetFatherCard(cardCode);
+            if (string.IsNullOrEmpty(fatherCard)) return;
 
             EventFilters filters = null;
-
             try
             {
-                filters = VariablesGlobales.SBO_Application.GetFilter(); 
-                VariablesGlobales.SBO_Application.SetFilter(null);  
+                filters = VariablesGlobales.SBO_Application.GetFilter();
+                VariablesGlobales.SBO_Application.SetFilter(null);
 
-                ((EditText)SAPbouiCOM.Framework.Application.SBO_Application.Forms.Item(pVal.FormUID).Items.Item("BCMSOLDTO").Specific).Value = "";
-                ((EditText)SAPbouiCOM.Framework.Application.SBO_Application.Forms.Item(pVal.FormUID).Items.Item("BCMSOLDTO").Specific).Value =  GetAdressBCM_SoldTo(fatherCard);
+                var edt = (EditText)oForm.Items.Item("BCMSOLDTO").Specific;
+                edt.Value = GetAdressBCM_SoldTo(fatherCard);
             }
             catch (Exception e)
             {
-                string msg = "SOLDTO_CardCodeValidateAfter: " + e.Message;
-                throw new Exception(msg);
+                throw new Exception("SOLDTO_CardCodeValidateAfter: " + e.Message);
             }
             finally
             {
-                VariablesGlobales.SBO_Application.SetFilter(filters);  
+                if (filters != null) VariablesGlobales.SBO_Application.SetFilter(filters);
             }
         }
- 
-         private void DisplayAdressToSoldOrNot(ItemEvent pVal)
+
+        //private string GetFatherCard(string cardCode)
+        //{
+        //    SAPbobsCOM.Recordset rs = (SAPbobsCOM.Recordset)
+        //        VariablesGlobales.oCompany.GetBusinessObject(SAPbobsCOM.BoObjectTypes.BoRecordset);
+        //    try
+        //    {
+        //        rs.DoQuery($"SELECT \"FatherCard\" FROM OCRD WHERE \"CardCode\" = '{cardCode.Replace("'", "''")}'");
+        //        return rs.EoF ? "" : rs.Fields.Item(0).Value.ToString().Trim();
+        //    }
+        //    finally
+        //    {
+        //        System.Runtime.InteropServices.Marshal.ReleaseComObject(rs);
+        //    }
+        //}
+
+        private string GetFatherCard(string cardCode)
+        {
+            SAPbobsCOM.Company oCompany = (SAPbobsCOM.Company)
+                SAPbouiCOM.Framework.Application.SBO_Application.Company.GetDICompany();
+
+            SAPbobsCOM.Recordset rs = (SAPbobsCOM.Recordset)
+                oCompany.GetBusinessObject(SAPbobsCOM.BoObjectTypes.BoRecordset);
+            try
+            {
+                rs.DoQuery($"SELECT \"FatherCard\" FROM OCRD WHERE \"CardCode\" = '{cardCode.Replace("'", "''")}'");
+                return rs.EoF ? "" : rs.Fields.Item(0).Value.ToString().Trim();
+            }
+            finally
+            {
+                System.Runtime.InteropServices.Marshal.ReleaseComObject(rs);
+            }
+        }
+        private void DisplayAdressToSoldOrNot(ItemEvent pVal)
          {
             try
             {
