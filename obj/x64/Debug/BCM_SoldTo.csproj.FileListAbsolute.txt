@@ -1,0 +1,123 @@
+D:\00 - Synchronisation\OneDrive - TEAMWORK SYSTEM INFRASTRUCTURE\ferutti\Développements\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\bin\x64\Debug\BCM_SoldTo.exe.config
+D:\00 - Synchronisation\OneDrive - TEAMWORK SYSTEM INFRASTRUCTURE\ferutti\Développements\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\bin\x64\Debug\BCM_SoldTo.exe
+D:\00 - Synchronisation\OneDrive - TEAMWORK SYSTEM INFRASTRUCTURE\ferutti\Développements\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\bin\x64\Debug\BCM_SoldTo.pdb
+D:\00 - Synchronisation\OneDrive - TEAMWORK SYSTEM INFRASTRUCTURE\ferutti\Développements\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\bin\x64\Debug\de\BCM_SoldTo.resources.dll
+D:\00 - Synchronisation\OneDrive - TEAMWORK SYSTEM INFRASTRUCTURE\ferutti\Développements\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\bin\x64\Debug\en\BCM_SoldTo.resources.dll
+D:\00 - Synchronisation\OneDrive - TEAMWORK SYSTEM INFRASTRUCTURE\ferutti\Développements\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\bin\x64\Debug\es\BCM_SoldTo.resources.dll
+D:\00 - Synchronisation\OneDrive - TEAMWORK SYSTEM INFRASTRUCTURE\ferutti\Développements\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\bin\x64\Debug\fr\BCM_SoldTo.resources.dll
+D:\00 - Synchronisation\OneDrive - TEAMWORK SYSTEM INFRASTRUCTURE\ferutti\Développements\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\bin\x64\Debug\it\BCM_SoldTo.resources.dll
+D:\00 - Synchronisation\OneDrive - TEAMWORK SYSTEM INFRASTRUCTURE\ferutti\Développements\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\bin\x64\Debug\nl\BCM_SoldTo.resources.dll
+D:\00 - Synchronisation\OneDrive - TEAMWORK SYSTEM INFRASTRUCTURE\ferutti\Développements\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\bin\x64\Debug\pt\BCM_SoldTo.resources.dll
+D:\00 - Synchronisation\OneDrive - TEAMWORK SYSTEM INFRASTRUCTURE\ferutti\Développements\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.Properties.Resources.resources
+D:\00 - Synchronisation\OneDrive - TEAMWORK SYSTEM INFRASTRUCTURE\ferutti\Développements\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.ResourcesFiles.Res.de.resources
+D:\00 - Synchronisation\OneDrive - TEAMWORK SYSTEM INFRASTRUCTURE\ferutti\Développements\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.ResourcesFiles.Res.en.resources
+D:\00 - Synchronisation\OneDrive - TEAMWORK SYSTEM INFRASTRUCTURE\ferutti\Développements\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.ResourcesFiles.Res.es.resources
+D:\00 - Synchronisation\OneDrive - TEAMWORK SYSTEM INFRASTRUCTURE\ferutti\Développements\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.ResourcesFiles.Res.fr.resources
+D:\00 - Synchronisation\OneDrive - TEAMWORK SYSTEM INFRASTRUCTURE\ferutti\Développements\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.ResourcesFiles.Res.it.resources
+D:\00 - Synchronisation\OneDrive - TEAMWORK SYSTEM INFRASTRUCTURE\ferutti\Développements\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.ResourcesFiles.Res.nl.resources
+D:\00 - Synchronisation\OneDrive - TEAMWORK SYSTEM INFRASTRUCTURE\ferutti\Développements\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.ResourcesFiles.Res.pt.resources
+D:\00 - Synchronisation\OneDrive - TEAMWORK SYSTEM INFRASTRUCTURE\ferutti\Développements\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.csproj.GenerateResource.cache
+D:\00 - Synchronisation\OneDrive - TEAMWORK SYSTEM INFRASTRUCTURE\ferutti\Développements\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.csproj.CoreCompileInputs.cache
+D:\00 - Synchronisation\OneDrive - TEAMWORK SYSTEM INFRASTRUCTURE\ferutti\Développements\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\obj\x64\Debug\de\BCM_SoldTo.resources.dll
+D:\00 - Synchronisation\OneDrive - TEAMWORK SYSTEM INFRASTRUCTURE\ferutti\Développements\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\obj\x64\Debug\en\BCM_SoldTo.resources.dll
+D:\00 - Synchronisation\OneDrive - TEAMWORK SYSTEM INFRASTRUCTURE\ferutti\Développements\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\obj\x64\Debug\es\BCM_SoldTo.resources.dll
+D:\00 - Synchronisation\OneDrive - TEAMWORK SYSTEM INFRASTRUCTURE\ferutti\Développements\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\obj\x64\Debug\fr\BCM_SoldTo.resources.dll
+D:\00 - Synchronisation\OneDrive - TEAMWORK SYSTEM INFRASTRUCTURE\ferutti\Développements\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\obj\x64\Debug\it\BCM_SoldTo.resources.dll
+D:\00 - Synchronisation\OneDrive - TEAMWORK SYSTEM INFRASTRUCTURE\ferutti\Développements\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\obj\x64\Debug\nl\BCM_SoldTo.resources.dll
+D:\00 - Synchronisation\OneDrive - TEAMWORK SYSTEM INFRASTRUCTURE\ferutti\Développements\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\obj\x64\Debug\pt\BCM_SoldTo.resources.dll
+D:\00 - Synchronisation\OneDrive - TEAMWORK SYSTEM INFRASTRUCTURE\ferutti\Développements\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.exe
+D:\00 - Synchronisation\OneDrive - TEAMWORK SYSTEM INFRASTRUCTURE\ferutti\Développements\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.pdb
+D:\01_DEVELOPPEMENTS\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\bin\x64\Debug\BCM_SoldTo.exe.config
+D:\01_DEVELOPPEMENTS\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\bin\x64\Debug\BCM_SoldTo.exe
+D:\01_DEVELOPPEMENTS\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\bin\x64\Debug\BCM_SoldTo.pdb
+D:\01_DEVELOPPEMENTS\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\bin\x64\Debug\de\BCM_SoldTo.resources.dll
+D:\01_DEVELOPPEMENTS\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\bin\x64\Debug\en\BCM_SoldTo.resources.dll
+D:\01_DEVELOPPEMENTS\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\bin\x64\Debug\es\BCM_SoldTo.resources.dll
+D:\01_DEVELOPPEMENTS\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\bin\x64\Debug\fr\BCM_SoldTo.resources.dll
+D:\01_DEVELOPPEMENTS\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\bin\x64\Debug\it\BCM_SoldTo.resources.dll
+D:\01_DEVELOPPEMENTS\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\bin\x64\Debug\nl\BCM_SoldTo.resources.dll
+D:\01_DEVELOPPEMENTS\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\bin\x64\Debug\pt\BCM_SoldTo.resources.dll
+D:\01_DEVELOPPEMENTS\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.csprojAssemblyReference.cache
+D:\01_DEVELOPPEMENTS\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.Properties.Resources.resources
+D:\01_DEVELOPPEMENTS\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.ResourcesFiles.Res.de.resources
+D:\01_DEVELOPPEMENTS\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.ResourcesFiles.Res.en.resources
+D:\01_DEVELOPPEMENTS\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.ResourcesFiles.Res.es.resources
+D:\01_DEVELOPPEMENTS\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.ResourcesFiles.Res.fr.resources
+D:\01_DEVELOPPEMENTS\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.ResourcesFiles.Res.it.resources
+D:\01_DEVELOPPEMENTS\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.ResourcesFiles.Res.nl.resources
+D:\01_DEVELOPPEMENTS\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.ResourcesFiles.Res.pt.resources
+D:\01_DEVELOPPEMENTS\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.csproj.GenerateResource.cache
+D:\01_DEVELOPPEMENTS\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.csproj.CoreCompileInputs.cache
+D:\01_DEVELOPPEMENTS\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\obj\x64\Debug\de\BCM_SoldTo.resources.dll
+D:\01_DEVELOPPEMENTS\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\obj\x64\Debug\en\BCM_SoldTo.resources.dll
+D:\01_DEVELOPPEMENTS\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\obj\x64\Debug\es\BCM_SoldTo.resources.dll
+D:\01_DEVELOPPEMENTS\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\obj\x64\Debug\fr\BCM_SoldTo.resources.dll
+D:\01_DEVELOPPEMENTS\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\obj\x64\Debug\it\BCM_SoldTo.resources.dll
+D:\01_DEVELOPPEMENTS\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\obj\x64\Debug\nl\BCM_SoldTo.resources.dll
+D:\01_DEVELOPPEMENTS\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\obj\x64\Debug\pt\BCM_SoldTo.resources.dll
+D:\01_DEVELOPPEMENTS\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.exe
+D:\01_DEVELOPPEMENTS\Clients\SICAME\SICAME_ADDON\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.pdb
+D:\01_DEVELOPPEMENTS\SICAME\BCM_SoldTo\bin\x64\Debug\BCM_SoldTo.exe.config
+D:\01_DEVELOPPEMENTS\SICAME\BCM_SoldTo\bin\x64\Debug\BCM_SoldTo.exe
+D:\01_DEVELOPPEMENTS\SICAME\BCM_SoldTo\bin\x64\Debug\BCM_SoldTo.pdb
+D:\01_DEVELOPPEMENTS\SICAME\BCM_SoldTo\bin\x64\Debug\de\BCM_SoldTo.resources.dll
+D:\01_DEVELOPPEMENTS\SICAME\BCM_SoldTo\bin\x64\Debug\en\BCM_SoldTo.resources.dll
+D:\01_DEVELOPPEMENTS\SICAME\BCM_SoldTo\bin\x64\Debug\es\BCM_SoldTo.resources.dll
+D:\01_DEVELOPPEMENTS\SICAME\BCM_SoldTo\bin\x64\Debug\fr\BCM_SoldTo.resources.dll
+D:\01_DEVELOPPEMENTS\SICAME\BCM_SoldTo\bin\x64\Debug\it\BCM_SoldTo.resources.dll
+D:\01_DEVELOPPEMENTS\SICAME\BCM_SoldTo\bin\x64\Debug\nl\BCM_SoldTo.resources.dll
+D:\01_DEVELOPPEMENTS\SICAME\BCM_SoldTo\bin\x64\Debug\pt\BCM_SoldTo.resources.dll
+D:\01_DEVELOPPEMENTS\SICAME\BCM_SoldTo\bin\x64\Debug\SAPBusinessOneSDK.dll
+D:\01_DEVELOPPEMENTS\SICAME\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.csprojAssemblyReference.cache
+D:\01_DEVELOPPEMENTS\SICAME\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.Properties.Resources.resources
+D:\01_DEVELOPPEMENTS\SICAME\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.ResourcesFiles.Res.de.resources
+D:\01_DEVELOPPEMENTS\SICAME\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.ResourcesFiles.Res.en.resources
+D:\01_DEVELOPPEMENTS\SICAME\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.ResourcesFiles.Res.es.resources
+D:\01_DEVELOPPEMENTS\SICAME\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.ResourcesFiles.Res.fr.resources
+D:\01_DEVELOPPEMENTS\SICAME\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.ResourcesFiles.Res.it.resources
+D:\01_DEVELOPPEMENTS\SICAME\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.ResourcesFiles.Res.nl.resources
+D:\01_DEVELOPPEMENTS\SICAME\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.ResourcesFiles.Res.pt.resources
+D:\01_DEVELOPPEMENTS\SICAME\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.csproj.GenerateResource.cache
+D:\01_DEVELOPPEMENTS\SICAME\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.csproj.CoreCompileInputs.cache
+D:\01_DEVELOPPEMENTS\SICAME\BCM_SoldTo\obj\x64\Debug\de\BCM_SoldTo.resources.dll
+D:\01_DEVELOPPEMENTS\SICAME\BCM_SoldTo\obj\x64\Debug\en\BCM_SoldTo.resources.dll
+D:\01_DEVELOPPEMENTS\SICAME\BCM_SoldTo\obj\x64\Debug\es\BCM_SoldTo.resources.dll
+D:\01_DEVELOPPEMENTS\SICAME\BCM_SoldTo\obj\x64\Debug\fr\BCM_SoldTo.resources.dll
+D:\01_DEVELOPPEMENTS\SICAME\BCM_SoldTo\obj\x64\Debug\it\BCM_SoldTo.resources.dll
+D:\01_DEVELOPPEMENTS\SICAME\BCM_SoldTo\obj\x64\Debug\nl\BCM_SoldTo.resources.dll
+D:\01_DEVELOPPEMENTS\SICAME\BCM_SoldTo\obj\x64\Debug\pt\BCM_SoldTo.resources.dll
+D:\01_DEVELOPPEMENTS\SICAME\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.csproj.CopyComplete
+D:\01_DEVELOPPEMENTS\SICAME\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.exe
+D:\01_DEVELOPPEMENTS\SICAME\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.pdb
+Y:\AddOns\From SICAME Group\Addon Teamwork\Sources_Addons_Sicame\BCM_SoldTo\bin\x64\Debug\BCM_SoldTo.exe.config
+Y:\AddOns\From SICAME Group\Addon Teamwork\Sources_Addons_Sicame\BCM_SoldTo\bin\x64\Debug\BCM_SoldTo.exe
+Y:\AddOns\From SICAME Group\Addon Teamwork\Sources_Addons_Sicame\BCM_SoldTo\bin\x64\Debug\BCM_SoldTo.pdb
+Y:\AddOns\From SICAME Group\Addon Teamwork\Sources_Addons_Sicame\BCM_SoldTo\bin\x64\Debug\de\BCM_SoldTo.resources.dll
+Y:\AddOns\From SICAME Group\Addon Teamwork\Sources_Addons_Sicame\BCM_SoldTo\bin\x64\Debug\en\BCM_SoldTo.resources.dll
+Y:\AddOns\From SICAME Group\Addon Teamwork\Sources_Addons_Sicame\BCM_SoldTo\bin\x64\Debug\es\BCM_SoldTo.resources.dll
+Y:\AddOns\From SICAME Group\Addon Teamwork\Sources_Addons_Sicame\BCM_SoldTo\bin\x64\Debug\fr\BCM_SoldTo.resources.dll
+Y:\AddOns\From SICAME Group\Addon Teamwork\Sources_Addons_Sicame\BCM_SoldTo\bin\x64\Debug\it\BCM_SoldTo.resources.dll
+Y:\AddOns\From SICAME Group\Addon Teamwork\Sources_Addons_Sicame\BCM_SoldTo\bin\x64\Debug\nl\BCM_SoldTo.resources.dll
+Y:\AddOns\From SICAME Group\Addon Teamwork\Sources_Addons_Sicame\BCM_SoldTo\bin\x64\Debug\pt\BCM_SoldTo.resources.dll
+Y:\AddOns\From SICAME Group\Addon Teamwork\Sources_Addons_Sicame\BCM_SoldTo\bin\x64\Debug\SAPBusinessOneSDK.dll
+Y:\AddOns\From SICAME Group\Addon Teamwork\Sources_Addons_Sicame\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.csproj.AssemblyReference.cache
+Y:\AddOns\From SICAME Group\Addon Teamwork\Sources_Addons_Sicame\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.Properties.Resources.resources
+Y:\AddOns\From SICAME Group\Addon Teamwork\Sources_Addons_Sicame\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.ResourcesFiles.Res.de.resources
+Y:\AddOns\From SICAME Group\Addon Teamwork\Sources_Addons_Sicame\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.ResourcesFiles.Res.en.resources
+Y:\AddOns\From SICAME Group\Addon Teamwork\Sources_Addons_Sicame\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.ResourcesFiles.Res.es.resources
+Y:\AddOns\From SICAME Group\Addon Teamwork\Sources_Addons_Sicame\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.ResourcesFiles.Res.fr.resources
+Y:\AddOns\From SICAME Group\Addon Teamwork\Sources_Addons_Sicame\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.ResourcesFiles.Res.it.resources
+Y:\AddOns\From SICAME Group\Addon Teamwork\Sources_Addons_Sicame\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.ResourcesFiles.Res.nl.resources
+Y:\AddOns\From SICAME Group\Addon Teamwork\Sources_Addons_Sicame\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.ResourcesFiles.Res.pt.resources
+Y:\AddOns\From SICAME Group\Addon Teamwork\Sources_Addons_Sicame\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.csproj.GenerateResource.cache
+Y:\AddOns\From SICAME Group\Addon Teamwork\Sources_Addons_Sicame\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.csproj.CoreCompileInputs.cache
+Y:\AddOns\From SICAME Group\Addon Teamwork\Sources_Addons_Sicame\BCM_SoldTo\obj\x64\Debug\de\BCM_SoldTo.resources.dll
+Y:\AddOns\From SICAME Group\Addon Teamwork\Sources_Addons_Sicame\BCM_SoldTo\obj\x64\Debug\en\BCM_SoldTo.resources.dll
+Y:\AddOns\From SICAME Group\Addon Teamwork\Sources_Addons_Sicame\BCM_SoldTo\obj\x64\Debug\es\BCM_SoldTo.resources.dll
+Y:\AddOns\From SICAME Group\Addon Teamwork\Sources_Addons_Sicame\BCM_SoldTo\obj\x64\Debug\fr\BCM_SoldTo.resources.dll
+Y:\AddOns\From SICAME Group\Addon Teamwork\Sources_Addons_Sicame\BCM_SoldTo\obj\x64\Debug\it\BCM_SoldTo.resources.dll
+Y:\AddOns\From SICAME Group\Addon Teamwork\Sources_Addons_Sicame\BCM_SoldTo\obj\x64\Debug\nl\BCM_SoldTo.resources.dll
+Y:\AddOns\From SICAME Group\Addon Teamwork\Sources_Addons_Sicame\BCM_SoldTo\obj\x64\Debug\pt\BCM_SoldTo.resources.dll
+Y:\AddOns\From SICAME Group\Addon Teamwork\Sources_Addons_Sicame\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.csproj.CopyComplete
+Y:\AddOns\From SICAME Group\Addon Teamwork\Sources_Addons_Sicame\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.exe
+Y:\AddOns\From SICAME Group\Addon Teamwork\Sources_Addons_Sicame\BCM_SoldTo\obj\x64\Debug\BCM_SoldTo.pdb
